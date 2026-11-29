@@ -286,7 +286,7 @@ function Home() {
           </div>
           <div className={` mt-5 pt-5 textShadowBlack`}>
             {/* <div className={`${styles.hidden}`}>Coming Soon: <b>Profile V2</b> </div> */}
-            <i>    Currently working as a <span data-testid="SnFE" className="hot">Senior Front End Software Engineer</span> @
+            <i>     <span data-testid="SnFE" className="hot">Senior Front End Software Engineer</span> @
             </i>
           </div>
 
@@ -304,7 +304,7 @@ function Home() {
         >
           <Link to="/WebApps#knowitalls" title="See my work on knowitalls.com">
             {/* <span className="p-1 textShadowWhite">See My Work:</span> <br /> */}
-            <b className=" link"  style={{ padding: hovering ? '20px' : '16px', transition: 'padding .5s ease' }}>www.knowitalls.com</b></Link>
+            <b className=" link"  style={{ padding: hovering ? '20px' : '16px', transition: 'padding .5s ease' }}>K Innovations</b></Link>
           <br />
 
         </div>
@@ -358,7 +358,7 @@ function Home() {
             <h4 className="title text-center fs-2">Technologies used include:</h4>
             <div className={`mb-5 ${styles.mainTech}`} >
 
-              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="tech icon" title="AWS" />
+              <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" alt="tech icon" title="AWS" />
               <img src="https://www.svgrepo.com/show/349297/auth0.svg" alt="tech icon" title="Auth0 authentication by Okta" />
 
 
@@ -1005,7 +1005,7 @@ function Home() {
           >
 
             <div className={`py-4 wordSpace ${styles.knowitalls} `}  >
-              <Link className="link p-3" to="/WebApps#knowitalls" title="See my work on knowitalls.com">www.knowitalls.com</Link>
+              <Link className="link p-3" to="/WebApps#knowitalls" title="See my work on knowitalls.com">K Innovations</Link>
 
 
             </div>
