@@ -1,4 +1,4 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { RowCard } from '../rowCards/RowCard';
 import MyWork from '../links/MyWork';
@@ -7,6 +7,7 @@ import 'aos/dist/aos.css'; // Import AOS styles
 
 /* Refactored Feb 2023 */
 const FullStack = function () {
+   const [scaledId, setScaledId] = useState(null);
    const location = useLocation();
    useEffect(() => {
       window.scrollTo({ top: 0, left: 0, behavior: 'smooth' });
@@ -40,7 +41,7 @@ const FullStack = function () {
          </h3>
 
          <section className="width90">
-            <RowCard
+            <RowCard cardId="1" scaledId={scaledId} onScale={setScaledId}
                dataUrl1="https://maintracker.vercel.app/"
                link1={'https://maintracker.vercel.app/'}
                header1="Enterprise Fleet Management App"
@@ -57,7 +58,7 @@ const FullStack = function () {
                footer2="Built with TypeScript across front and backend for end-to-end type safety. Dashboard simplifies fleet management by centralizing control."
             />
 
-            <RowCard
+            <RowCard cardId="2" scaledId={scaledId} onScale={setScaledId}
                dataUrl1="https://authentication-pug.glitch.me/"
                link1={null}
                header1="Encrypted Authentication Using Passport and MongoDB"
@@ -76,7 +77,7 @@ const FullStack = function () {
                footer2="This App allows anonymous users to set password protected content on each 'board' on MongoDB "
             />
 
-            <RowCard
+            <RowCard cardId="3" scaledId={scaledId} onScale={setScaledId}
                dataUrl1="https://825f669b-dc9a-4bff-8630-5cbc22ac4b31-00-3ks6dkftqw91c.riker.replit.dev/"
                link1={null}
                header1="Sudoku Solver Game"
