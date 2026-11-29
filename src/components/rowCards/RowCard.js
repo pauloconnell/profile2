@@ -1,4 +1,4 @@
-import React, { useEffect, useState, useRef } from "react";
+import React, { useEffect, useRef } from "react";
 import styles from "./rowCard.module.css";
 
 // props are:
@@ -54,15 +54,12 @@ export const RowCard = function (props) {
     //     setIsDialogOpen(true);
     //     webAppsDialog.current.showModal();
     // }
-    const [is1Scaled, setIs1Scaled] = useState(false); 
-    const [is2Scaled, setIs2Scaled] = useState(false); 
+      const is1Scaled = props.scaledId === `${props.cardId}-1`;
+    const is2Scaled = props.scaledId === `${props.cardId}-2`;
 
-    const handleToggle = (num) => { 
-        if(num ===1){
-            setIs1Scaled(!is1Scaled); 
-        }else if(num === 2){
-            setIs2Scaled(!is2Scaled); 
-        }
+    const handleToggle = (num) => {
+        const id = `${props.cardId}-${num}`;
+        props.onScale(is1Scaled && num === 1 || is2Scaled && num === 2 ? null : id);
     };
 
 
